@@ -2,7 +2,7 @@ const messages = [
 
     `i don't know my feelings for you? i mean opkors i like talking to you. i get happy with every message you send and i even smile at the smallest things you sometimes do.`,
 
-    `i mean i wish time wasn't a problem so that we could talk forever. you've honestly made me change things about myself without me even realizing it. i've stopped playing games as much, i've been trying to be more useful, changed the time i wake up and somehow you've completely changed my routine 😭`,
+    `i mean i wish time wasn't a problem so that we could talk forever. you've honestly made me change things about myself without me even realizing it. i've stopped playing games as much, i've been trying to be more useful, changed the time i wake up and somehow you've completely changed my routine `,
 
     `like i literally wake up and the first thing i do is check my phone for you. i didn't even decide to do that, it just happened.`,
 
