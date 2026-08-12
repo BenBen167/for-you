@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Georgia, serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffe4ec,
+        #fff5f7,
+        #fce1eb
+    );
+
+    overflow: hidden;
+}
+
+
+/* Opening screen */
+
+.screen {
+    text-align: center;
+
+    animation: fadeIn 1.5s ease;
+}
+
+.envelope {
+    font-size: 100px;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 10px 0;
+
+    color: #6b3b4d;
+}
+
+p {
+    color: #80596a;
+    font-size: 18px;
+}
+
+
+button {
+    border: none;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    background: #ffffff;
+
+    color: #6b3b4d;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+}
+
+
+/* Letter */
+
+.letter {
+    width: 90%;
+    max-width: 700px;
+
+    animation: letterAppear 1.2s ease;
+}
+
+.paper {
+    background: rgba(255,255,255,0.95);
+
+    padding: 45px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    text-align: left;
+}
+
+#message {
+    color: #4e3540;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    white-space: pre-line;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* Floating hearts */
+
+.heart {
+    position: fixed;
+
+    bottom: -20px;
+
+    font-size: 20px;
+
+    animation: rise 6s linear forwards;
+
+    pointer-events: none;
+}
+
+
+/* Animations */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+@keyframes letterAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes rise {
+
+    from {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}

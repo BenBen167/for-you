@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 🌹</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="hearts"></div>
+
+    <!-- Opening screen -->
+    <div id="opening" class="screen">
+
+        <div class="envelope">
+            💌
+        </div>
+
+        <h1>For you</h1>
+
+        <p>I made something for you...</p>
+
+        <button onclick="openLetter()">Open it 🌹</button>
+
+    </div>
+
+
+    <!-- Letter -->
+    <div id="letter" class="letter hidden">
+
+        <div class="paper">
+
+            <div id="message"></div>
+
+            <button id="nextButton" onclick="nextMessage()">
+                continue 🌹
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
