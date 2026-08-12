@@ -30,7 +30,7 @@ const messages = [
 
     `maybe i don't have an answer for what i feel right now, and maybe i don't need one yet.`,
 
-    `maybe time will tell. 🤍`
+    `maybe time will tell. 🌹`
 
 ];
 
